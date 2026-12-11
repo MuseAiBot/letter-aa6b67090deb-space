@@ -1,5 +1,7 @@
 # Local Wait-Time Music
 
+![Letter Aa6B67090Deb Space](assets/hero.svg)
+
 Backup snapshot of the Muse letter **Local Wait-Time Music** (slug `letter-aa6b67090deb`), saved Dec 10 2026 in case the space is lost.
 
 This is a backup snapshot, not the live space. The live letter remains in Muse under slug `letter-aa6b67090deb`.
